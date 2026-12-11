@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img" aria-labelledby="title desc">
   <title id="title">Languages in public repositories</title>
-  <desc id="desc">Source language bytes grouped across six public original repositories.</desc>
+  <desc id="desc">Automatically generated GitHub profile metrics.</desc>
   <rect x="1" y="1" width="498" height="198" rx="8" fill="#0d1117" stroke="#30363d"/>
   <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
   <text x="24" y="34" fill="#e6edf3" font-size="16" font-weight="600">Top languages</text>
   <path d="M24 49h452" stroke="#30363d"/>
-  <rect x="24" y="64" width="199.14" height="8" fill="#3572A5"/>
-  <rect x="223.14" y="64" width="175.42" height="8" fill="#dea584"/>
-  <rect x="398.56" y="64" width="77.44" height="8" fill="#00ADD8"/>
+  <rect x="24.00" y="64" width="199.12" height="8" fill="#3572A5"/>
+  <rect x="223.12" y="64" width="175.45" height="8" fill="#dea584"/>
+  <rect x="398.57" y="64" width="77.43" height="8" fill="#00ADD8"/>
   <circle cx="28" cy="99" r="4" fill="#3572A5"/>
   <text x="40" y="103" fill="#c9d1d9" font-size="12">Python</text>
   <text x="220" y="103" fill="#8b949e" font-size="12" text-anchor="end">44.1%</text>

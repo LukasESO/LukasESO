@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img" aria-labelledby="title desc">
   <title id="title">GitHub profile statistics</title>
-  <desc id="desc">Six public original repositories, zero stars, zero followers.</desc>
+  <desc id="desc">Automatically generated GitHub profile metrics.</desc>
   <rect x="1" y="1" width="498" height="198" rx="8" fill="#0d1117" stroke="#30363d"/>
   <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
   <text x="24" y="34" fill="#e6edf3" font-size="16" font-weight="600">GitHub activity</text>
