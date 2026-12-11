@@ -30,6 +30,7 @@ I build developer tools that are fast, predictable, and easy to adopt: CLI utili
 | [portpulse](https://github.com/LukasESO/portpulse) · Go | Networking | Concurrent TCP, HTTP/HTTPS, and TLS diagnostics CLI and library. | `Zero-dependency` `Concurrency` `Networking` |
 | [secret-sniff](https://github.com/LukasESO/secret-sniff) · Python | Security tooling | Scan files and Git changes for secrets with a lightweight CLI designed for CI. | `Zero-dependency` `CLI` `CI/CD` |
 | [env-guard](https://github.com/LukasESO/env-guard) · Python | Developer tooling | Validate environment configuration and keep `.env.example` files in sync. | `Zero-dependency` `CLI` `Configuration` |
+| [cron_human](https://github.com/LukasESO/cron_human) · Ruby | Scheduling & CLI tooling | Dependency-free Cron parser, human-readable describer, phrase compiler, and calendar scheduler. | `Zero-dependency` `Parser` `Scheduling` |
 | [voxel-asset-lint](https://github.com/LukasESO/voxel-asset-lint) · Python | Game tooling | Statically inspect and validate voxel and JSON game assets. | `Parsers` `Validation` `Game tooling` |
 
 ## Tech stack
