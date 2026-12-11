@@ -41,16 +41,12 @@ I build developer tools that are fast, predictable, and easy to adopt: CLI utili
 ## GitHub activity
 
 <p>
-  <a href="https://github.com/LukasESO">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=LukasESO&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="LukasESO's GitHub statistics" />
-  </a>
-  <a href="https://github.com/LukasESO?tab=repositories">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LukasESO&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in LukasESO's public repositories" />
-  </a>
+  <img src="assets/profile-stats.svg" width="49%" alt="Public repository count, stars, and followers" />
+  <img src="assets/profile-languages.svg" width="49%" alt="Language breakdown across public original repositories" />
 </p>
+
+The cards are generated from GitHub's public API and committed to this repository daily. No third-party image service is required.
 
 ## Collaborate
 
 I’m open to thoughtful issues, pull requests, and ideas for practical open-source tools. If you’re working on developer infrastructure, CLI tooling, systems, or AI/MCP workflows, feel free to reach out through a repository discussion or issue.
-
-<sub>Stats cards are served by GitHub Readme Stats and may be subject to that service’s availability and caching.</sub>
