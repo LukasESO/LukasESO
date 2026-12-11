@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc" preserveAspectRatio="xMidYMid meet">
+  <title id="title">LukasESO — Systems, CLI Tooling &amp; Open-Source Infrastructure</title>
+  <desc id="desc">A dark terminal-inspired banner with blue, cyan, and green accents.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff" />
+      <stop offset="0.55" stop-color="#39c5cf" />
+      <stop offset="1" stop-color="#3fb950" />
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="#0d1117" />
+  <rect width="1200" height="280" rx="18" fill="url(#glow)" />
+  <rect x="1" y="1" width="1198" height="278" rx="17" fill="none" stroke="#30363d" stroke-width="2" />
+  <path d="M32 54h1136" stroke="#30363d" />
+  <circle cx="48" cy="31" r="6" fill="#f85149" />
+  <circle cx="70" cy="31" r="6" fill="#d29922" />
+  <circle cx="92" cy="31" r="6" fill="#3fb950" />
+  <text x="48" y="135" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="54" font-weight="700" letter-spacing="-2">LukasESO</text>
+  <rect x="48" y="157" width="58" height="4" rx="2" fill="url(#accent)" />
+  <text x="48" y="199" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20">Systems, CLI Tooling &amp; Open-Source Infrastructure</text>
+  <text x="48" y="229" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">for Developers &amp; AI Agents</text>
+  <text x="48" y="257" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">&gt; build tools that stay fast, deterministic, and useful</text>
+  <g fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-width="2" opacity="0.7">
+    <path d="M965 112h92l24 24h52" />
+    <path d="M965 168h54l24-24h90" />
+    <path d="M965 224h92l24-24h52" />
+  </g>
+  <g fill="#0d1117" stroke="#58a6ff" stroke-width="2">
+    <circle cx="965" cy="112" r="5" />
+    <circle cx="965" cy="168" r="5" />
+    <circle cx="965" cy="224" r="5" />
+    <circle cx="1133" cy="136" r="5" />
+    <circle cx="1133" cy="144" r="5" />
+    <circle cx="1133" cy="200" r="5" />
+  </g>
+  <text x="1034" y="99" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">MCP</text>
+  <text x="1044" y="155" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">CLI</text>
+  <text x="1034" y="211" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">SYSTEMS</text>
+</svg>
